@@ -1,3 +1,2 @@
-#TreeLime 
-This component simplifies the deployment of a producer / consumer system in java.
-We imagined the component as a fruit tree, where each consumer (the result) is listening on its tail (root) and interconnected with others.
+TreeLime is a java component that try to simplifies a producer / consumer pattern.
+We imagined the component as a fruit tree where each consumer (lime) listening on its queue (root/wire) and is interconnected with others.
