@@ -4,11 +4,12 @@ Also has **command**, **configuration** and **getter** methods of the whole tree
 ## **Methods**
 
 ### Getter
-* newLime(Optional<String> key) get a new instance of Lime(consumer) builder
-* getWireSize()                 get a map key=> size of items in each consumers 
-* getWireBy(String key)         get the queue related to the lime key
+* newLime(Optional<String> key)    _Get a new instance of Lime(consumer) builder_
+* getWireSize()                    _Get a map key=> size of items in each consumers_
+* getWireBy(String key)            _Get the queue related to lime key_
+
 ### Command
-* shutdownLimeBy(String key)
+* shutdownLimeBy(String key)      _Shutdown a consumer by its key_
 * submitUncommited()
 * clearCutBrutal()
 * clearCutAwaitActs(millis)
