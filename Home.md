@@ -2,12 +2,14 @@ TreeLime is a java component that try to simplifies a producer / consumer patter
 We imagined the component as a fruit tree where each consumer (lime) listening on its queue (root/wire) and is interconnected with others.
 (I think this Isn't just the weed, but for give to  memory simple images references.)
 
-The main concepts:
+## The Main concepts:
 * **Tree** Creates, Configures and Retrieves Consumers.
 * **Lime** is a consumer, it manage the cycle of item retrieving and  elaborates it through his act function.
 * **Act**  is the consumer function
 
-Main features:
+## What it does:
+stop whole tree and consumers after inactivity
+stop consumer after inactivity in millis
 
 Follows an accurate graphical representation
 
