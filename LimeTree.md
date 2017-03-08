@@ -10,10 +10,10 @@ Also has **command**, **configuration** and **getter** methods of the whole tree
 
 ### Command
 * shutdownLimeBy(String key)      _Shutdown a consumer by its key_
-* submitUncommited()
-* clearCutBrutal()
-* clearCutAwaitActs(millis)
+* submitUncommited()              _Submit the consumer created but not committed in the threadpool_
+* clearCutBrutal()                _Shutdown the whole tree and consumers immediately_
+* clearCutAwaitActs(Optional<Long> millis) _Waits until all  consumers finish_
 
 ### Configuration
-* setTimeoutForInactivity(millis)
-* addListener(TreeLifeCycleListener)
+* setTimeoutForInactivity(millis)     _Set time in millis of inactivity allowed. After clearCutBrutal_
+* addListener(TreeLifeCycleListener)  _Adds a listener to follow the entire life cycle of the tree_
