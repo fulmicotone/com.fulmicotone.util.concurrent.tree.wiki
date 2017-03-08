@@ -6,11 +6,11 @@ Also has **Command**, **Configuration**, **Statistic** methods of the whole tree
 
 
 **Command**
-*newLime(Optional<String> key)
+* newLime(Optional<String> key)
 *
-*clearCutBrutal()
-*clearCutAwaitActs(millis)
+* clearCutBrutal()
+* clearCutAwaitActs(millis)
 
 **Configurations** 
-*setTimeoutForInactivity(millis)
-*addListener(TreeLifeCycleListener)
+* setTimeoutForInactivity(millis)
+* addListener(TreeLifeCycleListener)
