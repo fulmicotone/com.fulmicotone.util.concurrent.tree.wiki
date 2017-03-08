@@ -1,5 +1,6 @@
 The component deals with  creation, configuration and retrieve of consumers.
 Also has **command**, **configuration** and **getter** methods of the whole tree system.
+Following a short description of the main methods:
 
 ## **Methods**
 
@@ -15,5 +16,5 @@ Also has **command**, **configuration** and **getter** methods of the whole tree
 * clearCutAwaitActs(Optional<Long> millis) _Waits until all  consumers finish_
 
 ### Configuration
-* setTimeoutForInactivity(millis)     _Set time in millis of inactivity allowed. After clearCutBrutal_
-* addListener(TreeLifeCycleListener)  _Adds a listener to follow the entire life cycle of the tree_
+* setTimeoutForInactivity(millis)     _Set time in millis of inactivity allowed. After will be invoked clearCutBrutal_
+* addListener(TreeLifeCycleListener)  _Adds a listener to follow the entire tree life cycle_
