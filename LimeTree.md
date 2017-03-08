@@ -1,13 +1,15 @@
 The component deals with  creation, configuration and retrieve of consumers.
-Also has **Command**, **Configuration**, **Statistic** methods of the whole tree system.
-
+Also has **command**, **configuration** and **getter** methods of the whole tree system.
 
 **Methods**
- 
-Statistics
+Getter
+* newLime(Optional<String> key)
+* getWireSize()
+* getWireBy(String key)
 
 Command
-* newLime(Optional<String> key)
+* shutdownLimeBy(String key)
+* submitUncommited()
 * clearCutBrutal()
 * clearCutAwaitActs(millis)
 
