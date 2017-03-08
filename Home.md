@@ -10,9 +10,9 @@ The main concepts:
 Follows an accurate graphical representation
 
 ![](http://i65.tinypic.com/2rf90s9.jpg) 
-* **A** Fruits Consumers
-* **B** Trunk  Commons Area here it possible intercept any item committed
-* **C** Roots  Each root is related to a fruit  
+* **A** Fruits Consumers area
+* **B** Trunk  Commons Area here can intercept any item added
+* **C** Roots  Each root is related to a fruit. It's a tool to submit an item inside a fruit.  
 
  
 
