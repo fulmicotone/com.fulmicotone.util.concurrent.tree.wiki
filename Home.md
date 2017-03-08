@@ -8,12 +8,14 @@ We imagined the component as a fruit tree where each consumer (lime) listening o
 * **Act**  is the consumer function
 
 ## What it does:
+* smoothly create consumer<T> without knowing any concurrency concept.
+* connect output of one consumer with others
+* wait until all consumers have finished 
 * stop whole tree and consumers after inactivity expressed in millis
 * stop consumer after inactivity expressed in millis
+* resubmit a consumer if it's terminated unexpected
 * follow the tree life cycle through a custom interface
-* wait until all consumer have finished 
-* resubmit a consumer if terminated unexpected
-* intercept each item submit through a monitor runnuble
+* intercept each item that has been submitted to the tree, through a monitor runnuble
 
 Follows an accurate graphical representation
 
