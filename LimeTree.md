@@ -2,15 +2,15 @@ The component deals with  creation, configuration and retrieve of consumers.
 Also has **Command**, **Configuration**, **Statistic** methods of the whole tree system.
 
 
-**Statistics**
+**Methods**
+ 
+Statistics
 
-
-**Command**
+Command
 * newLime(Optional<String> key)
-*
 * clearCutBrutal()
 * clearCutAwaitActs(millis)
 
-**Configurations** 
+Configurations 
 * setTimeoutForInactivity(millis)
 * addListener(TreeLifeCycleListener)
