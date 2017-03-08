@@ -8,11 +8,12 @@ We imagined the component as a fruit tree where each consumer (lime) listening o
 * **Act**  is the consumer function
 
 ## What it does:
-* stop whole tree and consumers after inactivity
-* stop consumer after inactivity in millis
-* follow the tree life cycle through a interface
+* stop whole tree and consumers after inactivity expressed in millis
+* stop consumer after inactivity expressed in millis
+* follow the tree life cycle through a custom interface
 * wait until all consumer have finished 
 * resubmit a consumer if terminated unexpected
+* intercept each item submit through a monitor runnuble
 
 Follows an accurate graphical representation
 
