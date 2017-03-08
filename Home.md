@@ -7,6 +7,8 @@ The main concepts:
 * **Lime** is a consumer, it manage the cycle of item retrieving and  elaborates it through his act function.
 * **Act**  is the consumer function
 
+Main features:
+
 Follows an accurate graphical representation
 
 ![](http://i65.tinypic.com/2rf90s9.jpg) 
