@@ -1,5 +1,5 @@
 ## **Simple Example**
-### Act printing a string
+### Tree with one Lime that  consumes String through Act function that simply print it.
 
 
     LimeTree tree=new LimeTree();
@@ -8,7 +8,7 @@
     tree.clearCutAwaitActs();//blocks main thread until tree or all fruits finish
 
 ## **Minimum Item Speed Flow**
-### Consumer finish if waits  more than 500 millis.
+### Consumer finish if waits  more than 500 millis for an item.
 
     LimeTree tree=new LimeTree();
     
