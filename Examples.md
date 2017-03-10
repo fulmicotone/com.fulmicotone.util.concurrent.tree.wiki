@@ -34,24 +34,25 @@
 
         /**LIME A DEFINITION**/
         BlockingQueue<String> wireA = tree
-                .<String>newLime()
-                .setAct((element, contextTree, MeConsumer) -> {
+                .<String>newLime() .setAct((item, treeContex, MeConsumer) -> {
                     try {
-
-                            //get queue of Lime with key B and put element + _A suffix
-                           contextTree.<String>getWireBy("B").put(element+"_A");
-
+                            //editing the String item adding "_A" suffix and put it in a B consumer's queue
+                           contextTree.<String>getWireBy("B").put(item+"_A");
                     } catch (InterruptedException e1) {
                         e1.printStackTrace();
                     }
                 })
-                .create("A").getWire();
+                .create("A")
+                .getWire();
 
         /**LIME B DEFINITION**/
          tree
-                .<String>newLime()
-                .setAct((e, t, c) -> output.add(e+"_B"))
+                .<String>newLime() .setAct((item, treeContext, Consumer) -> system.out.print(item)
                 .create("B");
+
+
+         wireA.put("test);
+         tree.clearCutAwaitActs();//blocks main thread until tree or all fruits finish
 
 
 
