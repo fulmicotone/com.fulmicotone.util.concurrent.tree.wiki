@@ -28,7 +28,7 @@
     tree.clearCutAwaitActs();//blocks main thread until tree or all fruits finish
 
 
-## **Show Consumers Connection**
+## **Consumers Interaction**
 ### In this example is shown how two consumers can dialogue.
 
 
