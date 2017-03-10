@@ -28,5 +28,32 @@
     tree.clearCutAwaitActs();//blocks main thread until tree or all fruits finish
 
 
+## **Show Consumers Connection**
+### In this example is shown how two consumers can dialogue.
+
+
+        /**LIME A DEFINITION**/
+        BlockingQueue<String> wireA = tree
+                .<String>newLime()
+                .setAct((element, contextTree, MeConsumer) -> {
+                    try {
+
+                            //get queue of Lime with key B and put element + _A suffix
+                           contextTree.<String>getWireBy("B").put(element+"_A");
+
+                    } catch (InterruptedException e1) {
+                        e1.printStackTrace();
+                    }
+                })
+                .create("A").getWire();
+
+        /**LIME B DEFINITION**/
+         tree
+                .<String>newLime()
+                .setAct((e, t, c) -> output.add(e+"_B"))
+                .create("B");
+
+
+
 
 
