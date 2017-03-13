@@ -15,7 +15,7 @@ We imagined the component as a fruit tree where each consumer (lime) listening o
 * stop consumer after inactivity expressed in millis
 * resubmit a consumer if it's terminated unexpected
 * follow the tree life cycle through a custom interface
-* intercept each item that has been submitted to the tree, through a monitor runnuble
+* intercept each item that has been submitted to the tree, through a monitor runnable
 
 Follows an accurate graphical representation
 
